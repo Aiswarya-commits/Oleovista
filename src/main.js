@@ -16,6 +16,8 @@ import { MobileSmoothScroll } from './ui/Mobilesmoothscroll.js';
 import { OliviaAssistant } from './ui/Olivia.js';
 import { HomeParticles } from './home/HomeParticles.js';
 import { PageParticles } from './pages/PageParticles.js';   // NEW: Home-style particle background for the other pages
+import { inject } from '@vercel/analytics';
+inject();
 class App {
   constructor() {
     this.canvas = document.getElementById('webgl-canvas');
