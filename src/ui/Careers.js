@@ -194,7 +194,7 @@ export const JOBS = [
   // },
   {
     id: 'OV-SEC-101',
-    title: 'Penetration Tester – Attack Surface Management (ASM) & Exploit Validation',
+    title: 'Freelance Penetration Tester – Attack Surface Management (ASM) & Exploit Validation',
     dept: 'Security',
     // location: 'Kochi, Kerala, India',
     type: 'Full-time · Remote / On-site',
