@@ -224,7 +224,40 @@ export const JOBS = [
       'Background in detection engineering or purple teaming (building and validating Sigma, WAF or EDR detection logic)',
       'Links to your GitHub, custom Nuclei templates, CVE advisories or security write-ups (add them in the LinkedIn / portfolio field when applying)'
     ]
-  }];
+  },
+    {
+    id: 'OV-SEC-102',
+    title: 'Freelance / Contract Attack Surface Management (ASM) Analyst & Report Writer',
+    dept: 'Security',
+    // location: 'Remote (UK Preferred)',
+    type: 'Contract / Freelance (Per-Report or Retainer Basis) · Remote (UK Preferred)',
+    experience: 'Entry to mid-level',
+    summary: 'Review raw reconnaissance data from open-source ASM scans, validate findings to eliminate false positives, and produce clear, executive-ready vulnerability and exposure reports for clients.',
+    about: 'We are looking for a detail-oriented Attack Surface Management (ASM) Analyst to review raw reconnaissance data from open-source ASM scans, validate findings to eliminate false positives, and produce clear, executive-ready vulnerability and exposure reports for clients. This is a focused, analytical reporting role, not a deep manual penetration testing engagement. You will take the output of automated external reconnaissance scans (covering subdomains, exposed services, misconfigurations and known CVEs) and translate raw technical logs into structured, actionable security reports. How to apply: please send a brief overview of your experience with open-source reconnaissance tools alongside an anonymised sample vulnerability or ASM report (or a 1–2 finding sample write-up demonstrating your formatting and remediation writing style).',
+    responsibilities: [
+      'Scan output triage & validation: review raw JSON, CSV and XML outputs from open-source reconnaissance and vulnerability scanning tools (such as Subfinder, Httpx, Nuclei, Nmap and Amass) to verify exposed assets and confirm true positives',
+      'False-positive elimination: manually check flagged endpoints, SSL/TLS configurations, exposed panels and CVE detections to ensure zero false positives reach the client deliverable',
+      'Risk prioritisation: accurately score and categorise findings (Critical, High, Medium, Low, Informational) using CVSS v3.1/v4.0 metrics and real-world business context',
+      'Client-ready report writing: compile clear, well-structured ASM assessment reports',
+      'Report section – Executive Summary: a plain-English summary tailored for non-technical leadership and CISOs',
+      'Report section – External Asset Inventory: detailing discovered domains, subdomains, IP addresses and exposed ports/services',
+      'Report section – Technical Findings & Remediation Guidance: clean proof-of-concept evidence (screenshots, HTTP headers, tool output snippets) and practical step-by-step fix instructions',
+      'Platform & template compliance: populate findings into structured reporting templates (e.g. SysReptor, DefectDojo, or Markdown/DOCX formats) to strict quality and formatting standards'
+    ],
+    requirements: [
+      'Hands-on familiarity with open-source ASM & recon tools: practical experience interpreting results from tools such as Subfinder, Httpx, Nuclei, Nmap, Gobuster/FFuf, WhatWeb and SSLyze/TestSSL',
+      'Strong technical writing skills: proven ability to write concise, accurate, grammatically clean security reports in British English that bridge the gap between raw tool output and actionable remediation',
+      'Web & network fundamentals: solid grasp of DNS records, HTTP/HTTPS headers, TLS/SSL certificates, common cloud misconfigurations (AWS/Azure/Cloudflare) and OWASP Top 10 / common external exposures',
+      'Attention to detail: high discipline around formatting, evidence verification, and ensuring findings are accurately scoped to authorised client domains'
+    ],
+    niceToHave: [
+      'Experience working with SysReptor, DefectDojo, or Markdown-based security reporting workflows',
+      'Entry-level to mid-level offensive security or cyber certifications (e.g. CompTIA Security+, CySA+, eJPT, PNPT, or CREST CPSA)',
+      'Prior experience writing penetration test, vulnerability assessment, or external attack surface reports for UK SMEs or MSPs'
+    ]
+  }
+
+];
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
